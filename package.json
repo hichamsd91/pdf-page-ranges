@@ -1,0 +1,36 @@
+{
+  "name": "pdf-page-ranges",
+  "version": "1.0.0",
+  "description": "Parse and format PDF page ranges (1,3,5 / 1-5 / 5- / -5 / all) as zero-based indices. Zero dependencies, pure functions.",
+  "type": "module",
+  "main": "src/pdf-ranges.js",
+  "exports": {
+    ".": "./src/pdf-ranges.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/pdf-ranges.test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "page-range",
+    "page-ranges",
+    "pages",
+    "print",
+    "parse"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hichamsd91/pdf-page-ranges.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hichamsd91/pdf-page-ranges/issues"
+  },
+  "homepage": "https://github.com/hichamsd91/pdf-page-ranges#readme"
+}
